@@ -82,7 +82,18 @@ const About = () => {
                                 <span className='crossBarContent'>PROJECTS</span>
                             </div>
                         </a>
-                        
+                        <a  href={"/Pdf/resume.pdf"} target='_blank' rel="noreferrer">
+                            <div>
+                                <span className='crossBar'></span>
+                                <span className='crossBarContent'>RESUME</span>
+                            </div>
+                        </a>
+                        <a href="/contact">
+                            <div>
+                                <span className='crossBar'></span>
+                                <span className='crossBarContent'>LET'S TALK</span>
+                            </div>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -131,26 +142,30 @@ const About = () => {
                         <img width="28" height="28" src="https://img.icons8.com/material-rounded/28/94A3B8/mail.png" alt="mail"/>
                     </Link>
                 </div>
+                <div className=' LeftSideContent'>
+                    <a  href={"/Pdf/resume.pdf"} target='_blank' rel="noreferrer">
+                        <div>
+                            <span className='crossBar'></span>
+                            <span className='crossBarContent'>RESUME</span>
+                        </div>
+                    </a>
+                    <a href="/contact">
+                        <div>
+                            <span className='crossBar'></span>
+                            <span className='crossBarContent'>LET'S TALK</span>
+                        </div>
+                    </a>
+                </div>
             </div>
 
             <div className={`SunCover ${activateSpace ? "Open" : ""}`}>
                 <ScrollSpy>
                     <div id='about'>
-                        <div>             
-                            My journey into software development began in 2016 during my university studies, when I was first introduced to C++. What started as curiosity quickly grew into a passion for building solutions through technology. 
-                            Since then, I have expanded my expertise across multiple programming languages and frameworks, including Python, Django, Flask, JavaScript, React, Next.js, and modern cloud-based development tools.
-                        </div>
-                        <div className='pt-3'>
-                            Over the years, I have worked on a wide range of projects spanning web applications, mobile applications, AI-powered solutions, and scalable backend systems. My experience includes developing production-ready software, collaborating with multidisciplinary teams, and delivering solutions that solve real business problems.
-                        </div>
-                        <div className='pt-3'>
-                            Beyond professional development, I have always enjoyed sharing knowledge and helping others grow. I have mentored and taught hundreds of students in web development, guiding them through programming fundamentals, software engineering concepts, and practical project development.
-                        </div>
-                        <div className="pt-3">
-                            Today, I am pursuing a Master's degree in Artificial Intelligence at Johannes Kepler University Linz, where I am further strengthening my expertise in machine learning, deep learning, and intelligent systems. My goal is to combine strong software engineering foundations with AI technologies to build impactful, scalable, and innovative solutions.
-                        </div>
-                        <div className="pt-3">
-                            I am driven by continuous learning, solving challenging problems, and transforming ideas into products that create meaningful value.
+                        <div> 
+                            Full-Stack Software Engineer with over 5 years of experience designing, developing, and deploying scalable web
+                            applications using modern frontend and backend technologies. Experienced with React, Next.js, TypeScript, Node.js,
+                            Python, Django, and FastAPI, with a growing specialization in Artificial Intelligence and Machine Learning to deliver
+                            intelligent, production-ready software solutions.            
                         </div>
                         <div className="pt-3">
                             <span className="text-warning">

@@ -58,7 +58,7 @@ a{
     max-width: 400px;
 }
 .LeftSideContent{
-    padding-top: 60px;
+    padding-top: 40px;
 }
 
 .LeftSideContent .crossBar{
@@ -100,7 +100,7 @@ a{
     background: rgb(255,255,255,.05);
 }
 .pt_project{
-    padding-top: 100px;
+    padding-top: 60px;
 }
 .center{
     text-align: center;
@@ -274,7 +274,7 @@ ul{
         font-size: 30px;
     }
     .pt_project{
-        padding-top: 60px;
+        padding-top: 40px;
     }
 }
 
