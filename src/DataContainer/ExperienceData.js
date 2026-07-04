@@ -3,7 +3,7 @@ const ExperienceData = () => {
     const data = [
         {
             name: "KIDS MULTICULTURAL WORLD (USA)",
-            position: "Software Engineer & E-commerce Operations Lead",
+            position: "Software Engineer",
             date: "2019-2025",
             description: `
                 Designed, developed, and scaled a full-stack fashion competition platform using React and Django, supporting 2,000+ daily active users and 12,000+ weekly visits through secure REST APIs, optimized performance, and SEO best practices that contributed to a 70% increase in company revenue.
@@ -15,7 +15,7 @@ const ExperienceData = () => {
         ,
         {
             name: "Mayrian",
-            position: "Software Developer (Contract)",
+            position: "Software Engineer",
             date: "2024",
             description: `
                 Designed, developed, and scaled production-ready full-stack applications using React, Next.js, TypeScript, GraphQL, and modern backend technologies, optimizing cloud infrastructure to reduce annual costs by over €2,000, earning promotion from Junior to Senior Software Engineer within one month, and collaborating across engineering, AI, and design teams to deliver high-performance enterprise solutions.
@@ -45,7 +45,7 @@ const ExperienceData = () => {
         // },
         {
             name: "CT Digital",
-            position: "Full Stack Developer",
+            position: "Web Developer",
             date: "2021 - 2023",
             description: `
                     Built, maintained, and deployed production-ready web applications from Figma designs, collaborating with designers, backend engineers, and stakeholders to deliver scalable, full-stack digital solutions throughout the entire software development lifecycle.
