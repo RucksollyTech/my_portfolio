@@ -88,7 +88,7 @@ const Projects = () => {
                                 <span className="pl_1 textColor">Github</span>
                             </NavDropdown.Item>
                             <NavDropdown.Divider />
-                            <NavDropdown.Item target='_blank' rel="noreferrer" href="https://www.linkedin.com/in/chibuzor-anthony-907289191">
+                            <NavDropdown.Item target='_blank' rel="noreferrer" href="https://www.linkedin.com/in/anthony-chibuzor-okenwa">
                                 <img width="24" height="24" src="https://img.icons8.com/ios-filled/24/94A3B8/linkedin.png" alt="linkedin"/>
                                 <span className="pl_1 textColor">LinkedIn</span>
                             </NavDropdown.Item>
@@ -102,7 +102,7 @@ const Projects = () => {
                             <a href="https://github.com/RucksollyTech" target='_blank' rel="noreferrer">
                                 <img width="27" height="27" src="https://img.icons8.com/material-sharp/27/94A3B8/github.png" alt="github"/>
                             </a>
-                            <a href="https://www.linkedin.com/in/chibuzor-anthony-907289191" target='_blank' rel="noreferrer">
+                            <a href="https://www.linkedin.com/in/anthony-chibuzor-okenwa" target='_blank' rel="noreferrer">
                                 <img width="27" height="27" src="https://img.icons8.com/ios-filled/27/94A3B8/linkedin.png" alt="linkedin"/>
                             </a>
                             

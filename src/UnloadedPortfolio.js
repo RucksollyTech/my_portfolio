@@ -68,7 +68,7 @@ const UnloadedPortfolio = () => {
                     <a className='pr-1' href="https://github.com/RucksollyTech" target='_blank' rel="noreferrer">
                         <img width="27" height="27" src="https://img.icons8.com/material-sharp/27/94A3B8/github.png" alt="github"/>
                     </a>
-                    <a className='pr-1' href="https://www.linkedin.com/in/chibuzor-anthony-907289191" target='_blank' rel="noreferrer">
+                    <a className='pr-1' href="https://www.linkedin.com/in/anthony-chibuzor-okenwa" target='_blank' rel="noreferrer">
                         <img width="27" height="27" src="https://img.icons8.com/ios-filled/27/94A3B8/linkedin.png" alt="linkedin"/>
                     </a>
                     <a className='pr-1' href="/contact">
